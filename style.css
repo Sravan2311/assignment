@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: #343541;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+    padding: 20px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #202123;
+    color: white;
+    border: none;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    background: #19c37d;
+    border: none;
+    cursor: pointer;
+}
+
+canvas {
+    margin-top: 20px;
+    background: white;
+}

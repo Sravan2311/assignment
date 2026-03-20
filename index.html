@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Handwritten Assignment Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Indie+Flower&family=Dancing+Script&display=swap" rel="stylesheet">
+
+    <!-- jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>AI Handwritten Assignment Generator</h1>
+
+    <input type="text" id="topic" placeholder="Enter Topic">
+
+    <button onclick="generateAI()">Generate AI Assignment</button>
+
+    <textarea id="text" placeholder="Or enter your own text..."></textarea>
+
+    <select id="style">
+        <option value="hand1">Neat (Girl)</option>
+        <option value="hand2">Rough (Boy)</option>
+        <option value="hand3">Cursive</option>
+    </select>
+
+    <input type="file" id="upload" accept="image/*">
+
+    <div class="buttons">
+        <button onclick="preview()">Preview</button>
+        <button onclick="downloadPDF()">Download PDF</button>
+    </div>
+
+    <canvas id="canvas"></canvas>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
